@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<bpr:release xmlns:bpr="http://www.blueprism.co.uk/product/release">
+    <bpr:name>Demoprocess</bpr:name>
+    <bpr:release-notes />
+    <bpr:created>2026-06-28 13:41:54Z</bpr:created>
+    <bpr:package-id>-1</bpr:package-id>
+    <bpr:package-name>&lt;Adhoc Package&gt;</bpr:package-name>
+    <bpr:user-created-by>admin</bpr:user-created-by>
+    <bpr:contents count="2">
+        <process id="1653ebec-44ce-48e3-98be-06024655ec60" name="Demoprocess" published="true" xmlns="http://www.blueprism.co.uk/product/process"><process name="Demoprocess" version="1.0" bpversion="7.5.1.18099" cpeversion="10.0.136.0" narrative="This is a Demo Process" byrefcollection="true" processrunningmessage="" disableversioning="false"><view><camerax>0</camerax><cameray>0</cameray><zoom version="2">1.25</zoom></view><preconditions /><endpoint narrative="" /><stage stageid="5fe37c53-dc00-4aa2-b56b-3f3ebec93048" name="Start" type="Start"><display x="15" y="-105" /><onsuccess>b9504770-3d65-42cb-b7f6-09e8027cd34f</onsuccess></stage><stage stageid="bc88e137-09b8-4c4b-a318-aee3ab1142f8" name="End" type="End"><display x="15" y="90" /></stage><stage stageid="6f5b5003-12d5-4b7d-9110-33f71379ad11" name="Stage1" type="ProcessInfo"><display x="-195" y="-105" w="150" h="90" /></stage><stage stageid="b9504770-3d65-42cb-b7f6-09e8027cd34f" name="Store Value" type="Calculation"><display x="15" y="-15" /><onsuccess>bc88e137-09b8-4c4b-a318-aee3ab1142f8</onsuccess><calculation expression="[Num1] + [Num 2]" stage="Result" /></stage><stage stageid="491d61a5-7bbf-49a9-87c8-c29664f0bdb8" name="Output" type="Data"><display x="-180" y="-15" /><datatype>text</datatype><initialvalue /><private /><alwaysinit /></stage><stage stageid="4496e29c-f77b-46dd-9444-ba0f39deaadb" name="Num1" type="Data"><loginhibit onsuccess="true" /><display x="-180" y="30" /><datatype>number</datatype><initialvalue>1</initialvalue><private /><alwaysinit /></stage><stage stageid="06c3ce1f-bf16-424b-a101-802e32f6c7b8" name="Num 2" type="Data"><loginhibit onsuccess="true" /><display x="-180" y="75" /><datatype>number</datatype><initialvalue>4</initialvalue><private /><alwaysinit /></stage><stage stageid="2fe6861f-0ea2-40c0-b768-2df1bbe35b19" name="Result" type="Data"><display x="-180" y="120" /><datatype>number</datatype><initialvalue /><private /><alwaysinit /></stage></process></process>
+        <process-group id="ff522f8c-3ed9-4a52-a3d2-e67d588f721d" name="Default" isDefaultGroup="True" xmlns="http://www.blueprism.co.uk/product/process-group">
+            <members>
+                <process id="1653ebec-44ce-48e3-98be-06024655ec60" />
+            </members>
+        </process-group>
+    </bpr:contents>
+</bpr:release>
